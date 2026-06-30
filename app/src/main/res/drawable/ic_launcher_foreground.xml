@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized radiant sun core centered at (45, 45) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 45,30 C 53.284,30 60,36.716 60,45 C 60,53.284 53.284,60 45,60 C 36.716,60 30,53.284 30,45 C 30,36.716 36.716,30 45,30 Z" />
+        
+    <!-- Stylized radiant sun rays -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M45,22L45,16 M45,68L45,74 M22,45L16,45 M68,45L74,45 M29,29L24,24 M61,61L66,66 M29,61L24,66 M61,29L66,24"
+        android:strokeWidth="3"
+        android:strokeColor="#FFCA28"
+        android:strokeLineCap="round" />
+
+    <!-- Beautiful layered fluffy weather cloud overlapping the sun -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 52,65 C 47.5,65 44,61.4 44,57 C 44,53.5 46.2,50.5 49.3,49.4 C 49.1,48.6 49,47.8 49,47 C 49,41.4 53.4,37 59,37 C 62.4,37 65.5,38.8 67.2,41.5 C 68.8,40.5 70.8,40 73,40 C 78.5,40 83,44.4 83,50 C 83,50.7 82.9,51.4 82.7,52.1 C 85.3,53.4 87,56 87,59 C 87,62.3 84.3,65 81,65 Z" />
+</vector>
